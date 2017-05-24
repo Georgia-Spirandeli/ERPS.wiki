@@ -1,9 +1,6 @@
-# TÍTULO tem no caso
+# Sistema Acadêmico
 
-### NOME  tem no caso e é igual ao titulo
-Cadastrar Turma
-
-### DESCRIÇÃO não tem no caso
+### DESCRIÇÃO 
 Efetuar o cadastro de turmas no sistema
 
 ### ATORES 
