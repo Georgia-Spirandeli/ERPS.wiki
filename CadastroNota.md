@@ -10,29 +10,38 @@ Efetuar o cadastro de notas dos alunos
 1. Professores
 
 ### Pré Condições
-1. Professor Cadastrado
-1. Curso Cadastrado
-1. Aluno Cadastrado
-1. Aluno alocado em turma
-1. Aluno alocado em disciplina
+* Professor Cadastrado
+* Curso Cadastrado
+* Aluno Cadastrado
+* Aluno alocado em turma
+* Aluno alocado em disciplina
 
 ### Fluxo Principal
-1. Usuário acessa o cadastro de notas
-1. Sistema exibe alunos da disciplina
-1. Usuário seleciona aluno
-1. Sistema mostra tela de cadastro(Nota, regra de media)
-1. Usuário preenche campos e clica em salvar
-1. Sistema valida informações de acordo com regras:
-1. Sistema exibe retorno
+* Usuário acessa o cadastro de notas
+* Sistema exibe alunos da disciplina
+* Usuário seleciona aluno
+* Sistema mostra tela de cadastro(Nota, regra de media)
+* Usuário preenche campos e clica em salvar
+* Sistema valida informações de acordo com regras:
+* Sistema exibe retorno
 
 ### Fluxo Alternativo
-1. Fluxo A
-1. Fluxo A
+
+1.  Editar cadastro
+
+* Professor entra no sistema com o seu login e senha
+* Sistema mostra o cadastro de notas e as opções visíveis apenas para o Professor: Alterar, incluir, excluir, visualizar.
+* Professor escolhe a opção editar
+* Sistema exibe o cadastro de notas
+* Professor realizada as alterações necessárias
+* Sistema exibe a opção: "Salvar Alterações"
+* Professor escolhe a opção "Salvar Alterações"
+* Sistema emite mensagem que a alteração foi realizada
 
 ### Estrutura de Dados
-1. Aluno
-1. Nota
-1. Regra de media
+* Aluno
+* Nota
+* Regra de media
 
 ### Regras de Negócio
 **RN1** Validar nota
