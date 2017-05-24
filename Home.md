@@ -15,4 +15,71 @@
 [Cadastrar Turma](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroTurma)
 
 
+## Acadêmico 
+
+[Enturmar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Transferir Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Lançar Notas de Avaliação](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Lançar Notas de Trabalhos](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Consultar Notas](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Consultar Agenda de Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki) 
+
+[Agendar Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+## Financeiro
+
+[Gerar Mensalidade](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Imprimir Boleto](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Enviar Boleto por E-mail](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Cancelar Mensalidade](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Consolidar Extrato Bancário](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Efetuar Pagamento de Mensalidade](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Imprimir Recibo de Pagamento](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Negociar Mensalidade em Atraso](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Consultar Extrato Financeiro](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+## Relatórios
+
+[Ficha Acadêmica do Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Ficha Financeiro do Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Relação de Alunos por Turma](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+[Extrato Financeiro de Mensalidades](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
