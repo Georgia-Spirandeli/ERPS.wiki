@@ -15,6 +15,7 @@
 [Cadastrar Turma](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroTurma)
 
 
+
 ## ACADÊMICOS 
 
 [Enturmar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
@@ -30,6 +31,8 @@
 [Consultar Agenda de Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki) 
 
 [Agendar Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+
 
 ## FINANCEIRO
 
@@ -50,6 +53,8 @@
 [Negociar Mensalidade em Atraso](https://github.com/Georgia-Spirandeli/ERPS/wiki)
 
 [Consultar Extrato Financeiro](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+
+
 
 ## RELATÓRIOS
 
