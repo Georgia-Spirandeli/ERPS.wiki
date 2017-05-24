@@ -1,4 +1,6 @@
-Sistema Acadêmico
+# SISTEMA ACADÊMICO
+
+## CADASTROS
 
 [Cadastrar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroAluno)
 
