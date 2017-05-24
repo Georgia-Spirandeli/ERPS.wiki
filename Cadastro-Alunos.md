@@ -1,1 +1,0 @@
-[Cadastro Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroAluno)
