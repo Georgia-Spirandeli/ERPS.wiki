@@ -7,27 +7,41 @@ Cadastro de Disciplinas
 Efetuar o cadastro de disciplinas no sistema
 
 ### Atores
-1. Funcionário Secretaria
+* Funcionário Secretária
 
 ### Pré Condições
-1. Curso Cadastrado
+* Curso Cadastrado
 
 ### Fluxo Principal
-1. Usuário acessa o cadastro de disciplinas
-1. Sistema exibe disciplinas cadastradas
-1. Usuário seleciona opção incluir
-1. Sistema mostra tela de cadastro(Nome, Curso)
-1. Usuário preenche campos e clica em salvar
-1. Sistema valida informações de acordo com regras:
-1. Sistema exibe retorno
+* Usuário acessa o cadastro de disciplinas
+* Sistema exibe disciplinas cadastradas
+* Usuário seleciona opção incluir
+* Sistema mostra tela de cadastro(Nome, Curso)
+* Usuário preenche campos e clica em salvar
+* Sistema valida informações de acordo com regras:
+* Sistema exibe retorno
 
 ### Fluxo Alternativo
-1. Fluxo A
-1. Fluxo A
+
+1.  Editar cadastro
+
+* Secretária solicita ao administrador a opção para editar o cadastro
+* Administrador entra no sistema com o seu login e senha
+* Sistema mostra o cadastro da disciplina e as opções visíveis apenas para o Administrador: Alterar, incluir, excluir, visualizar.
+* Administrador escolhe a opção editar
+* Sistema exibe o cadastro da disciplina
+* Administrador realizada as alterações necessárias
+* Sistema exibe a opção: "Salvar Alterações"
+* Administrador escolhe a opção "Salvar Alterações"
+* Sistema emite mensagem que a alteração foi realizada
 
 ### Estrutura de Dados
-1. Nome
-1. Curso
+* Nome
+* Sigla
+* Curso
+* Horários
+* Descrição da Disciplina
+
 
 ### Regras de Negócio
 **RN1** Validar o nome da disciplina
