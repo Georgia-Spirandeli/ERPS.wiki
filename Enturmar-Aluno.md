@@ -10,7 +10,9 @@ Efetua a inclusão do aluno em uma turma.
 * Funcionário da secretaria
 
 ### Pré Condições
+
 Cadastrar Aluno [Cadastrar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroAluno)
+
 Cadastrar Turma [Cadastrar Turma](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroTurma)
 
 ### Fluxo Principal
