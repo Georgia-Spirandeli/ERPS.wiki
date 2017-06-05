@@ -23,7 +23,7 @@
 
 [Transferir Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Transferir-aluno)
 
-[Lançar Notas de Trabalhos](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+[Lançar Notas de Trabalhos](https://github.com/Georgia-Spirandeli/ERPS/wiki/Lan%C3%A7ar-Notas-de-Trabalhos)
 
 [Consultar Notas](https://github.com/Georgia-Spirandeli/ERPS/wiki)
 
