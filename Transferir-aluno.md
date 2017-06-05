@@ -16,7 +16,7 @@ Efetua a transferência do aluno de uma turma para outra.
 
  [Cadastrar Turma](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroTurma)
 
- [Enturmar aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Enturmar-Aluno)
+ [Enturmar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Enturmar-Aluno)
 
 
 ### Fluxo Principal
