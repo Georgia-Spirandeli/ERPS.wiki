@@ -21,7 +21,7 @@
 
 [Enturmar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki)
 
-[Transferir Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Transferir-aluno)eli/ERPS/wiki)
+[Transferir Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Transferir-aluno)
 
 [Lançar Notas de Trabalhos](https://github.com/Georgia-Spirandeli/ERPS/wiki)
 
