@@ -8,7 +8,7 @@ Efetua a transferência do aluno de uma turma para outra.
 
 ### Atores
 * Funcionário da secretaria
-* aluno
+* Aluno
 
 ### Pré Condições
 
