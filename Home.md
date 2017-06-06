@@ -29,8 +29,7 @@
 
 [Consultar Agenda de Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki/Consultar-Agenda-de-Avalia%C3%A7%C3%B5es) 
 
-[Agendar Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki)
-
+[Agendar Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki/Agendar-Avalia%C3%A7%C3%B5es)
 
 
 
