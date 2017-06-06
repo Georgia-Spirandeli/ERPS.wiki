@@ -23,7 +23,7 @@ Consultar agenda de avaliações
   
  [Cadastrar Professor] (https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
 
-
+ [Cadastrar Professor](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
 
 ### Fluxo Principal
 
