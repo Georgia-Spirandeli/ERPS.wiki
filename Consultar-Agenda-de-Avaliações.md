@@ -20,8 +20,6 @@ Consultar agenda de avaliações
  [Enturmar Aluno](https://github.com/Georgia-Spirandeli/ERPS/wiki/Enturmar-Aluno)
 
  [Cadastrar Disciplina](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroDisciplina)
-  
- [Cadastrar Professor] (https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
 
  [Cadastrar Professor](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
 
