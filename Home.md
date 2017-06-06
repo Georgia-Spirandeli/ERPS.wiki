@@ -25,7 +25,7 @@
 
 [Lançar Notas de Trabalhos](https://github.com/Georgia-Spirandeli/ERPS/wiki/Lan%C3%A7ar-Notas-de-Trabalhos)
 
-[Consultar Notas](https://github.com/Georgia-Spirandeli/ERPS/wiki)
+[Consultar Notas](https://github.com/Georgia-Spirandeli/ERPS/wiki/Consultar-Notas)
 
 [Consultar Agenda de Avaliações](https://github.com/Georgia-Spirandeli/ERPS/wiki) 
 
