@@ -56,5 +56,5 @@ Transferência
 
 Sistema deve consultar o limite de alunos por turma
 Se o limite for ultrapassado, não permitir transferência
-** RN2** Validar dependências da biblioteca
+**RN2** Validar dependências da biblioteca
 **RN3** Validar dependências financeiras
