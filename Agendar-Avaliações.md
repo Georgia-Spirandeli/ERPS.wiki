@@ -20,7 +20,7 @@ Agendar avaliações das turmas e disciplinas
 
  [Cadastrar Disciplina](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroDisciplina)
   
- [Cadastrar Professor] (https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
+ [Cadastrar Professor](https://github.com/Georgia-Spirandeli/ERPS/wiki/CadastroProfessor)
 
 
 
